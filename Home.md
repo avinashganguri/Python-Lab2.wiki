@@ -1,4 +1,4 @@
-**Python for Deep Learning for LAB 2	**
+**Python for Deep Learning for LAB 2**
 
 1. Using sequential model from keras, we have implemented the linear regression model in the boston house dataset.
 
